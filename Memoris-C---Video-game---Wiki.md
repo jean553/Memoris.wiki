@@ -1,3 +1,5 @@
+## Introduction
+
 Memoris is a video game developed in C++ using the SFML library. The program is open-source, distributed under the GNU General Public License. The game uses many assets ( musics, sounds, pictures... etc... ), all of them are distributed under various licenses ( CreativeCommons, GNU GPL/LGPL... etc... ) and can be used in this program.
 
 During the game, the player moves a pin on a 2D map. The map contains floors. Each floor contains cells. The player can move the pin from one cell to another. The goal is to move the pin from the departure to the arrival, find all the stars on the map, take the bonus ( life, time... etc... ), avoid the malus ( life manus one, less time... etc... )... etc... The map contains different kind of events that change the cells dispositions ( horizontal/vertical symmetry, rotation, translation, move from one floor to another... etc... ).
