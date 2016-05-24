@@ -12,4 +12,6 @@ The game is divided into series, each serie contains different level. Levels are
 
 The program is open-source, distributed under the GNU General Public License. The game uses many assets ( musics, sounds, pictures... etc... ), all of them are distributed under various licenses ( CreativeCommons, GNU GPL/LGPL... etc... ). 
 
-After individual verification of each asset license, all of them can be integrated in the project. Each asset source is recorded in the "Credits" section of the README.md file. **If you are the author of some of them and you don't want these resources to be used in Memoris, just let me know. The asset will be deleted immediately.**
+After individual verification of each asset license, all of them can be integrated in the project. Each asset source is recorded in the "Credits" section of the README.md file. 
+
+**If you are the author of some of them and you don't want these resources to be used in Memoris, just let me know. The asset will be deleted immediately.**
